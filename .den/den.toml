@@ -1,3 +1,6 @@
 name = "nixos-secrets"
-include = ["/workspace/common/main"]
+include = ["/workspace/common/main", "hub.nix"]
 packages = ["nx.curl", "nx.age", "nx.gnupg", "nx.sops"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
