@@ -12,7 +12,8 @@ result-*
 .decrypted~*
 
 # AI/LLM tool configs (user-specific, not committed)
-.claude/
+.claude/*
+!.claude/skills
 .cursor/
 .copilot/
 .aider*
